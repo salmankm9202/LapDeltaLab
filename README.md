@@ -1,5 +1,20 @@
 # LapDeltaLab
 
+[Open the interactive demo](https://salmankm9202.github.io/LapDeltaLab.html) · [Frontend source](app.jsx) · [Portfolio](https://salmankm9202.github.io/)
+
+## React 19 workspace
+
+Move the sector slider to inspect time gained or lost and the cumulative difference at each split. Compare runs with different sector counts. The hosted demo uses three precomputed synthetic reports. Start the local API at the root URL for custom CSV analysis and SQLite persistence.
+
+The compiled interface is included for immediate use. To change the UI, edit `app.jsx` and `styles.css`, then rebuild with Node.js 24 and npm.
+
+```sh
+npm ci
+npm run build
+```
+
+The build embeds dependencies and the sample data into `index.html`. This keeps the interface usable offline. The React components render from local state and derived metrics.
+
 **Where does a simulated lap lose time?**
 
 Compare two laps with different sample rates. Split the route into equal distances, locate each boundary by binary search and linearly interpolate elapsed time between adjacent observations. Subtract reference sector duration from candidate sector duration.

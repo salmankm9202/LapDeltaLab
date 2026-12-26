@@ -1,0 +1,13 @@
+{
+  "min": 2,
+  "max": 24,
+  "default": 8,
+  "step": 1,
+  "title": "Lap comparison",
+  "setting": "Equal sectors",
+  "chart": "Candidate minus reference \u00b7 ms",
+  "note": "Negative values indicate faster sectors. Splits use linear interpolation by distance.",
+  "color": "087966",
+  "category": "Simulation",
+  "name": "LapDeltaLab"
+}
